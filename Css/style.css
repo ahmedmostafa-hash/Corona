@@ -1,0 +1,266 @@
+* {
+    box-sizing: content-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: rgba(245, 245, 245, 0.929);
+}
+
+.nav-container {
+    width: 80%;
+    margin: auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-bottom: 50px;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+
+
+}
+
+.nav-link a {
+    text-decoration: none;
+    padding: 15px;
+    font-size: 22px;
+    color: #004d40;
+    text-shadow: 2px 2px 5px rgba(84, 175, 84, 0.5);
+
+}
+
+.nav-link a:hover {
+    color: #fa5652;
+    transition: .5s;
+}
+
+.nav-link .special-1 {
+    color: #fa5652;
+}
+
+.special-2 {
+    padding: 15px 30px 15px 30px;
+    border-radius: 30px;
+    border: 2px#fa5652 solid;
+}
+
+.header {
+    display: flex;
+    padding-bottom: 50px;
+}
+
+.header-container {
+    padding-left: 10%;
+}
+
+.header-content {
+    width: 40%;
+}
+
+.header-logo {
+    width: 60%;
+}
+
+.header-logo img {
+    width: 100%;
+}
+
+
+.header-content h3 {
+    color: #fa5652;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.header-content h1 {
+    line-height: 52px;
+    padding-bottom: 15px;
+    color: #004d40;
+    font-size: 60px;
+    line-height: 65px;
+}
+
+.header-content p {
+    margin-bottom: 30px;
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    line-height: 30px;
+    color: rgba(0, 0, 0, 0.507);
+    width: 90%;
+
+
+}
+
+.header-content a {
+    background-color: #fa5652;
+    padding: 15px 30px 15px 30px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+
+}
+
+.contagion-container {
+    width: 70%;
+    margin: auto;
+}
+
+.contagion-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.contagion-title p {
+    width: 40%;
+    text-align: center;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.507);
+}
+
+.contagion-title h3 {
+    font-size: 32px;
+    color: #fa5652;
+
+}
+
+.contagion-title h2 {
+    font-size: 50px;
+    color: #004d40;
+    margin-bottom: 10px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 33%;
+    padding-top: 40px;
+    padding-bottom: 20px;
+    background-color: white;
+    margin-top: 40px;
+    text-align: center;
+   box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    border-radius: 4px;
+}
+
+.cards img {
+    width: 75%;
+    margin-bottom: 10px;
+}
+
+.cards h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    color: #004d40;
+}
+
+.cards p {
+    font-size: 22px;
+    width: 90%;
+    color: rgba(0, 0, 0, 0.507);
+}
+
+.contagion-items {
+    display: flex;
+    gap: 15px;
+    padding-bottom: 50px;
+}
+
+.Symptomp-container {
+    width: 70%;
+    margin: auto;
+    padding-bottom: 50px;
+}
+
+.Symptomp-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.Symptomp-title p {
+    width: 63%;
+    text-align: center;
+    font-size: 24px;
+    color: rgba(0, 0, 0, 0.507);
+}
+
+.Symptomp-title h3 {
+    font-size: 32px;
+    color: #fa5652;
+
+}
+
+.Symptomp-title h2 {
+    font-size: 50px;
+    color: #004d40;
+    margin-bottom: 10px;
+}
+.Symptomp-image img{
+    width: 100%;
+}
+
+.corona-container{
+     width: 70%;
+    margin: auto;
+   
+}
+.corona{
+     display: flex;
+justify-content: space-between;
+align-items: center;
+    padding: 50px;
+    gap: 50px;
+}
+
+.corona-image{
+    
+ 
+ 
+}
+.corona-image img{
+    width: 100%;
+    margin-top: 50px;
+}
+
+.corona-title{
+   
+   
+    margin-right: 30px;
+    
+  
+}
+
+.corona-title h1{
+ font-size: 50px;
+    color: #004d40;
+    margin-bottom:25px;
+    margin-top: 25px;
+    text-align: center;
+}
+
+.corona-title h3{
+      font-size: 32px;
+    color: #fa5652;
+      text-align: center;
+}
+.corona-title p{
+   
+    line-height: 40px;
+    color: rgba(0, 0, 0, 0.507);
+   
+}
+
